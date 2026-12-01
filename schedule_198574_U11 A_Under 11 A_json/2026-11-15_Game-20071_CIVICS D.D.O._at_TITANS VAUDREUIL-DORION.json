@@ -1,0 +1,1968 @@
+{
+  "game": {
+    "number": "20071",
+    "date": "2026-11-15",
+    "startTime": "2026-11-15T13:15:00.000Z",
+    "endTime": "2026-11-15T14:15:00.000Z",
+    "timezone": "America/Toronto",
+    "division": "U11",
+    "gender": "Integrated",
+    "categoryId": "bf27e08e-8d52-41be-a097-a6cf79f4466a",
+    "seasonId": "2026-27",
+    "arenaId": 10657,
+    "scheduleId": 198574,
+    "groupId": null,
+    "crossGroupId": null,
+    "crossScheduleId": null,
+    "officeId": 5956,
+    "homeTeamId": 182477,
+    "awayTeamId": 182473,
+    "homeTeamComment": null,
+    "awayTeamComment": null,
+    "homeTeamStats": true,
+    "awayTeamStats": true,
+    "status": "Active",
+    "comments": null,
+    "isApproved": true,
+    "isCertified": true,
+    "spectators": null,
+    "actualStartTime": "2026-11-15T13:15:00.000Z",
+    "actualEndTime": "2026-11-15T14:05:00.000Z",
+    "homeDefaultColor": true,
+    "awayDefaultColor": true,
+    "id": 953800,
+    "updatedAt": "2026-11-15T14:43:29.333Z",
+    "category": {
+      "id": "bf27e08e-8d52-41be-a097-a6cf79f4466a",
+      "name": "U11 A",
+      "divisionId": "77fe1efb-ea1f-4bc1-8bb4-1319cac6c03c",
+      "gender": "Integrated",
+      "classId": "39f15a8b-5026-40b0-891b-e9241c77a186",
+      "order": 1803,
+      "i18n": {
+        "fr": {
+          "name": "M11 A"
+        }
+      },
+      "nameFr": "M11 A",
+      "externalId": "1eebee8b-14da-6384-a34d-024902f1a418",
+      "division": {
+        "id": "77fe1efb-ea1f-4bc1-8bb4-1319cac6c03c",
+        "name": "U11",
+        "shortName": "U11",
+        "order": 8,
+        "i18n": {
+          "fr": {
+            "name": "M11",
+            "shortName": "M11"
+          }
+        }
+      },
+      "class": {
+        "id": "39f15a8b-5026-40b0-891b-e9241c77a186",
+        "name": "A",
+        "shortName": "A",
+        "order": 3,
+        "i18n": {
+          "fr": {
+            "name": "A",
+            "shortName": "A"
+          }
+        }
+      }
+    },
+    "teamStats": [
+      {
+        "gameId": 953800,
+        "teamId": 182477,
+        "schemaId": "8f056ea1-457e-4fc6-b9f7-86e4e04eb058",
+        "id": 1582635,
+        "pk": 0,
+        "pim": 2,
+        "pko": 1,
+        "ppg": 0,
+        "ppo": 0,
+        "points": 0,
+        "goalFor": 0,
+        "shotFor": null,
+        "pointsPct": 0.333,
+        "gameResult": "loss",
+        "goalAgainst": 6,
+        "shotAgainst": null,
+        "winLossType": "regulation",
+        "sportsmanship": 1,
+        "sportsmanshipPim": {
+          "totalPim": 2,
+          "regularTimePim": 2
+        },
+        "penaltyOccurrences": 1
+      },
+      {
+        "gameId": 953800,
+        "teamId": 182473,
+        "schemaId": "8f056ea1-457e-4fc6-b9f7-86e4e04eb058",
+        "id": 1582636,
+        "pk": 0,
+        "pim": 0,
+        "pko": 0,
+        "ppg": 1,
+        "ppo": 1,
+        "points": 2,
+        "goalFor": 6,
+        "shotFor": null,
+        "pointsPct": 1,
+        "gameResult": "win",
+        "goalAgainst": 0,
+        "shotAgainst": null,
+        "winLossType": "regulation",
+        "sportsmanship": 1,
+        "sportsmanshipPim": {
+          "totalPim": 0,
+          "regularTimePim": 0
+        },
+        "penaltyOccurrences": 0
+      }
+    ],
+    "surface": {
+      "venueId": "c18c2833-a83e-4239-b552-2815c9500c6d",
+      "parentId": null,
+      "name": "Glace Dorion",
+      "fraction": null,
+      "alias": "DORION",
+      "timezone": "America/Toronto",
+      "sports": [
+        "Hockey"
+      ],
+      "type": "Ice",
+      "size": "M",
+      "path": "10657",
+      "externalId": "c73c963a-4817-49a2-806b-03d9c01c1967",
+      "id": 10657,
+      "venue": {
+        "id": "c18c2833-a83e-4239-b552-2815c9500c6d",
+        "name": "Aréna Vaudreuil-Dorion",
+        "address": "9 Rue Jeannotte",
+        "city": "Vaudreuil-Dorion",
+        "region": "QC",
+        "postalCode": "J7V 6E6",
+        "country": "Canada",
+        "alias": null,
+        "timezone": "America/Toronto",
+        "externalId": "59cce350-cec5-4c30-8da1-01719c0f59ed"
+      }
+    },
+    "schedule": {
+      "name": "Under 11 A",
+      "type": "League",
+      "division": "U11",
+      "gender": "Integrated",
+      "categoryId": "bf27e08e-8d52-41be-a097-a6cf79f4466a",
+      "startDate": "2026-10-01T00:00:00.000Z",
+      "endDate": "2027-04-10T00:00:00.000Z",
+      "gameFormat": null,
+      "seasonId": "2026-27",
+      "officeId": 5956,
+      "isPublic": true,
+      "comments": null,
+      "externalId": "1f1a21a7-c443-678a-b8dc-06262b6b783d",
+      "id": 198574,
+      "category": "A"
+    },
+    "awayTeam": {
+      "HCRId": "20261901019055",
+      "name": "CIVICS D.D.O.",
+      "shortName": "CIVICS D.D.O.",
+      "division": "U11",
+      "gender": "Integrated",
+      "categoryId": "bf27e08e-8d52-41be-a097-a6cf79f4466a",
+      "seasonId": "2026-27",
+      "logoId": null,
+      "externalId": "1f15deed-6259-6890-a778-06ea9bff85b5",
+      "isPublic": true,
+      "isSanctioned": true,
+      "homeColor": "BLUE",
+      "awayColor": "WHITE",
+      "id": 182473,
+      "createdAt": "2026-06-01T19:19:45.000Z",
+      "updatedAt": "2026-11-23T23:59:56.161Z",
+      "officeId": 5924,
+      "logoUrl": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15deed-6259-6890-a778-06ea9bff85b5/logos/small/1f1bc1fa-c7b6-66ac-a210-06ffe29c4c37.jpg",
+      "category": {
+        "id": "bf27e08e-8d52-41be-a097-a6cf79f4466a",
+        "name": "U11 A",
+        "divisionId": "77fe1efb-ea1f-4bc1-8bb4-1319cac6c03c",
+        "gender": "Integrated",
+        "classId": "39f15a8b-5026-40b0-891b-e9241c77a186",
+        "order": 1803,
+        "i18n": {
+          "fr": {
+            "name": "M11 A"
+          }
+        },
+        "nameFr": "M11 A",
+        "externalId": "1eebee8b-14da-6384-a34d-024902f1a418",
+        "division": {
+          "id": "77fe1efb-ea1f-4bc1-8bb4-1319cac6c03c",
+          "name": "U11",
+          "shortName": "U11",
+          "order": 8,
+          "i18n": {
+            "fr": {
+              "name": "M11",
+              "shortName": "M11"
+            }
+          }
+        },
+        "class": {
+          "id": "39f15a8b-5026-40b0-891b-e9241c77a186",
+          "name": "A",
+          "shortName": "A",
+          "order": 3,
+          "i18n": {
+            "fr": {
+              "name": "A",
+              "shortName": "A"
+            }
+          }
+        }
+      }
+    },
+    "homeTeam": {
+      "HCRId": "20261888019048",
+      "name": "TITANS VAUDREUIL-DORION",
+      "shortName": "TITANS VAUDREUIL-DORION",
+      "division": "U11",
+      "gender": "Integrated",
+      "categoryId": "bf27e08e-8d52-41be-a097-a6cf79f4466a",
+      "seasonId": "2026-27",
+      "logoId": null,
+      "externalId": "1f15deed-61fd-6bb2-b291-06ea9bff85b5",
+      "isPublic": true,
+      "isSanctioned": true,
+      "homeColor": "ROUGE",
+      "awayColor": "BLANC",
+      "id": 182477,
+      "createdAt": "2026-06-01T19:19:45.000Z",
+      "updatedAt": "2026-11-17T20:23:16.119Z",
+      "officeId": 5916,
+      "logoUrl": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb79336-86b1-6d02-b23d-06ba8f7ba4e0/logos/1ebc017d-c497-6d10-aeac-02d407c77c5a.png",
+      "category": {
+        "id": "bf27e08e-8d52-41be-a097-a6cf79f4466a",
+        "name": "U11 A",
+        "divisionId": "77fe1efb-ea1f-4bc1-8bb4-1319cac6c03c",
+        "gender": "Integrated",
+        "classId": "39f15a8b-5026-40b0-891b-e9241c77a186",
+        "order": 1803,
+        "i18n": {
+          "fr": {
+            "name": "M11 A"
+          }
+        },
+        "nameFr": "M11 A",
+        "externalId": "1eebee8b-14da-6384-a34d-024902f1a418",
+        "division": {
+          "id": "77fe1efb-ea1f-4bc1-8bb4-1319cac6c03c",
+          "name": "U11",
+          "shortName": "U11",
+          "order": 8,
+          "i18n": {
+            "fr": {
+              "name": "M11",
+              "shortName": "M11"
+            }
+          }
+        },
+        "class": {
+          "id": "39f15a8b-5026-40b0-891b-e9241c77a186",
+          "name": "A",
+          "shortName": "A",
+          "order": 3,
+          "i18n": {
+            "fr": {
+              "name": "A",
+              "shortName": "A"
+            }
+          }
+        }
+      }
+    },
+    "externalProviders": [
+      {
+        "id": "f1d29abf-6ba7-4401-8780-bf099628ea7b",
+        "targetType": "Game",
+        "targetId": "953800",
+        "service": "Streaming",
+        "link": "https://watch.livebarn.com/fr/video/1905/2026-11-15/08:15?utm_source=spordle&utm_medium=partner&utm_campaign=evergreen&utm_content=web",
+        "provider": "Livebarn",
+        "externalId": null
+      }
+    ],
+    "documents": [],
+    "isLive": false,
+    "score": {
+      "182473": 6,
+      "182477": 0
+    }
+  },
+  "boxScore": {
+    "gameNumber": "20071",
+    "teams": [
+      {
+        "id": 182477,
+        "name": "TITANS VAUDREUIL-DORION",
+        "isPublic": true,
+        "logoUrl": "https://d1yykh3c16sa22.cloudfront.net/organizations/1eb79336-86b1-6d02-b23d-06ba8f7ba4e0/logos/1ebc017d-c497-6d10-aeac-02d407c77c5a.png"
+      },
+      {
+        "id": 182473,
+        "name": "CIVICS D.D.O.",
+        "isPublic": true,
+        "logoUrl": "https://d1yykh3c16sa22.cloudfront.net/teams/1f15deed-6259-6890-a778-06ea9bff85b5/logos/small/1f1bc1fa-c7b6-66ac-a210-06ffe29c4c37.jpg"
+      }
+    ],
+    "goals": [
+      {
+        "gameTime": {
+          "period": "1",
+          "minutes": 0,
+          "seconds": 58,
+          "elapsedMinutes": 9,
+          "elapsedSeconds": 2
+        },
+        "teamId": 182473,
+        "participant": {
+          "fullName": "AIDEN ZINGBOIM",
+          "number": 9,
+          "participantId": 776528,
+          "isAffiliate": false
+        },
+        "assists": [],
+        "isPowerplay": false,
+        "isShorthanded": false,
+        "isEmptyNet": false,
+        "isPenaltyShot": false,
+        "isOwnGoal": null
+      },
+      {
+        "gameTime": {
+          "period": "1",
+          "minutes": 8,
+          "seconds": 18,
+          "elapsedMinutes": 1,
+          "elapsedSeconds": 42
+        },
+        "teamId": 182473,
+        "participant": {
+          "fullName": "ALEXANDER GABIZON",
+          "number": 14,
+          "participantId": 776519,
+          "isAffiliate": false
+        },
+        "assists": [],
+        "isPowerplay": false,
+        "isShorthanded": false,
+        "isEmptyNet": false,
+        "isPenaltyShot": false,
+        "isOwnGoal": null
+      },
+      {
+        "gameTime": {
+          "period": "3",
+          "minutes": 5,
+          "seconds": 23,
+          "elapsedMinutes": 6,
+          "elapsedSeconds": 37
+        },
+        "teamId": 182473,
+        "participant": {
+          "fullName": "JONAH SMITH",
+          "number": 13,
+          "participantId": 776531,
+          "isAffiliate": false
+        },
+        "assists": [
+          {
+            "fullName": "ALEX MACRAMALLA",
+            "number": 3,
+            "participantId": 1012525,
+            "isAffiliate": false
+          },
+          {
+            "fullName": "AIDEN ZINGBOIM",
+            "number": 9,
+            "participantId": 776528,
+            "isAffiliate": false
+          }
+        ],
+        "isPowerplay": false,
+        "isShorthanded": false,
+        "isEmptyNet": false,
+        "isPenaltyShot": false,
+        "isOwnGoal": null
+      },
+      {
+        "gameTime": {
+          "period": "1",
+          "minutes": 3,
+          "seconds": 15,
+          "elapsedMinutes": 6,
+          "elapsedSeconds": 45
+        },
+        "teamId": 182473,
+        "participant": {
+          "fullName": "JONAH SMITH",
+          "number": 13,
+          "participantId": 776531,
+          "isAffiliate": false
+        },
+        "assists": [
+          {
+            "fullName": "NICOLAS HAMILOS",
+            "number": 10,
+            "participantId": 776535,
+            "isAffiliate": false
+          },
+          {
+            "fullName": "ALEX MACRAMALLA",
+            "number": 3,
+            "participantId": 1012525,
+            "isAffiliate": false
+          }
+        ],
+        "isPowerplay": false,
+        "isShorthanded": false,
+        "isEmptyNet": false,
+        "isPenaltyShot": false,
+        "isOwnGoal": null
+      },
+      {
+        "gameTime": {
+          "period": "3",
+          "minutes": 9,
+          "seconds": 20,
+          "elapsedMinutes": 2,
+          "elapsedSeconds": 40
+        },
+        "teamId": 182473,
+        "participant": {
+          "fullName": "LAWSON HAMILTON",
+          "number": 18,
+          "participantId": 776522,
+          "isAffiliate": false
+        },
+        "assists": [],
+        "isPowerplay": true,
+        "isShorthanded": false,
+        "isEmptyNet": false,
+        "isPenaltyShot": false,
+        "isOwnGoal": null
+      },
+      {
+        "gameTime": {
+          "period": "1",
+          "minutes": 2,
+          "seconds": 45,
+          "elapsedMinutes": 7,
+          "elapsedSeconds": 15
+        },
+        "teamId": 182473,
+        "participant": {
+          "fullName": "ANGELO ZHANG",
+          "number": 7,
+          "participantId": 765305,
+          "isAffiliate": false
+        },
+        "assists": [],
+        "isPowerplay": false,
+        "isShorthanded": false,
+        "isEmptyNet": false,
+        "isPenaltyShot": false,
+        "isOwnGoal": null
+      }
+    ],
+    "shootout": [],
+    "penalties": [
+      {
+        "gameTime": {
+          "period": "3",
+          "minutes": 10,
+          "seconds": 29,
+          "elapsedMinutes": 1,
+          "elapsedSeconds": 31
+        },
+        "teamId": 182477,
+        "infraction": "Body checking",
+        "duration": {
+          "name": "Minor",
+          "description": null,
+          "i18n": {
+            "fr": {
+              "name": "Mineure"
+            }
+          }
+        },
+        "participant": {
+          "fullName": "MATHIS BELANGER",
+          "number": 46,
+          "participantId": 756230,
+          "isAffiliate": false
+        },
+        "isBenchPenalty": false,
+        "code": null,
+        "i18n": {
+          "fr": {
+            "infraction": "Mise en échec corporelle"
+          }
+        }
+      }
+    ]
+  },
+  "lineups": {
+    "182473": [
+      {
+        "id": 3753672,
+        "number": 2,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F",
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 765317,
+          "fullName": "EVAN JOSEPH TAZA",
+          "lastName": "TAZA",
+          "firstName": "EVAN JOSEPH"
+        },
+        "participantId": 765317
+      },
+      {
+        "id": 3753676,
+        "number": 3,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "C"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1012525,
+          "fullName": "ALEX MACRAMALLA",
+          "lastName": "MACRAMALLA",
+          "firstName": "ALEX"
+        },
+        "participantId": 1012525
+      },
+      {
+        "id": 3753675,
+        "number": 6,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F",
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1012508,
+          "fullName": "MAX LOUIE YUSI",
+          "lastName": "YUSI",
+          "firstName": "MAX LOUIE"
+        },
+        "participantId": 1012508
+      },
+      {
+        "id": 3753668,
+        "number": 7,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 765305,
+          "fullName": "ANGELO ZHANG",
+          "lastName": "ZHANG",
+          "firstName": "ANGELO"
+        },
+        "participantId": 765305
+      },
+      {
+        "id": 3753670,
+        "number": 8,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F",
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1012504,
+          "fullName": "JAMES MAKRISOPOULOS",
+          "lastName": "MAKRISOPOULOS",
+          "firstName": "JAMES"
+        },
+        "participantId": 1012504
+      },
+      {
+        "id": 3753677,
+        "number": 9,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 776528,
+          "fullName": "AIDEN ZINGBOIM",
+          "lastName": "ZINGBOIM",
+          "firstName": "AIDEN"
+        },
+        "participantId": 776528
+      },
+      {
+        "id": 3753667,
+        "number": 10,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 776535,
+          "fullName": "NICOLAS HAMILOS",
+          "lastName": "HAMILOS",
+          "firstName": "NICOLAS"
+        },
+        "participantId": 776535
+      },
+      {
+        "id": 3753669,
+        "number": 13,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 776531,
+          "fullName": "JONAH SMITH",
+          "lastName": "SMITH",
+          "firstName": "JONAH"
+        },
+        "participantId": 776531
+      },
+      {
+        "id": 3754088,
+        "number": 14,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 776519,
+          "fullName": "ALEXANDER GABIZON",
+          "lastName": "GABIZON",
+          "firstName": "ALEXANDER"
+        },
+        "participantId": 776519
+      },
+      {
+        "id": 3753673,
+        "number": 18,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F",
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 776522,
+          "fullName": "LAWSON HAMILTON",
+          "lastName": "HAMILTON",
+          "firstName": "LAWSON"
+        },
+        "participantId": 776522
+      },
+      {
+        "id": 3753671,
+        "number": 30,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": true,
+        "positions": [
+          "G"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 776536,
+          "fullName": "GAVIN PERLIS",
+          "lastName": "PERLIS",
+          "firstName": "GAVIN"
+        },
+        "participantId": 776536
+      },
+      {
+        "id": 3910014,
+        "number": null,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "Head Coach"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 753114,
+          "fullName": "ANGELO HAMILOS",
+          "lastName": "HAMILOS",
+          "firstName": "ANGELO"
+        },
+        "participantId": 753114
+      },
+      {
+        "id": 3810456,
+        "number": null,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "Assistant Coach"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1019802,
+          "fullName": "ALLEN MACRAMALLA",
+          "lastName": "MACRAMALLA",
+          "firstName": "ALLEN"
+        },
+        "participantId": 1019802
+      },
+      {
+        "id": 3884969,
+        "number": null,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "Assistant Coach"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 765313,
+          "fullName": "PATRICK TAZA",
+          "lastName": "TAZA",
+          "firstName": "PATRICK"
+        },
+        "participantId": 765313
+      },
+      {
+        "id": 3768782,
+        "number": null,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "Assistant Coach"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1012511,
+          "fullName": "PAUL MAKRISOPOULOS",
+          "lastName": "MAKRISOPOULOS",
+          "firstName": "PAUL"
+        },
+        "participantId": 1012511
+      }
+    ],
+    "182477": [
+      {
+        "id": 3873084,
+        "number": 15,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756105,
+          "fullName": "HELIOS JOYAL JEANTY",
+          "lastName": "JOYAL JEANTY",
+          "firstName": "HELIOS"
+        },
+        "participantId": 756105
+      },
+      {
+        "id": 3873081,
+        "number": 19,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 755143,
+          "fullName": "WILLIAM LAGUE",
+          "lastName": "LAGUE",
+          "firstName": "WILLIAM"
+        },
+        "participantId": 755143
+      },
+      {
+        "id": 3873076,
+        "number": 20,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756227,
+          "fullName": "ÉDOUARD LEBUIS",
+          "lastName": "LEBUIS",
+          "firstName": "ÉDOUARD"
+        },
+        "participantId": 756227
+      },
+      {
+        "id": 3873087,
+        "number": 28,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1516068,
+          "fullName": "MICHAËL VERREAULT",
+          "lastName": "VERREAULT",
+          "firstName": "MICHAËL"
+        },
+        "participantId": 1516068
+      },
+      {
+        "id": 3873077,
+        "number": 36,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756171,
+          "fullName": "EMILE CHÉNARD",
+          "lastName": "CHÉNARD",
+          "firstName": "EMILE"
+        },
+        "participantId": 756171
+      },
+      {
+        "id": 3873078,
+        "number": 46,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756230,
+          "fullName": "MATHIS BELANGER",
+          "lastName": "BELANGER",
+          "firstName": "MATHIS"
+        },
+        "participantId": 756230
+      },
+      {
+        "id": 3873079,
+        "number": 47,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756342,
+          "fullName": "THOMAS MCCARTHY",
+          "lastName": "MCCARTHY",
+          "firstName": "THOMAS"
+        },
+        "participantId": 756342
+      },
+      {
+        "id": 3873085,
+        "number": 51,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756345,
+          "fullName": "HOLDEN VALADE",
+          "lastName": "VALADE",
+          "firstName": "HOLDEN"
+        },
+        "participantId": 756345
+      },
+      {
+        "id": 3873080,
+        "number": 64,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "D"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756229,
+          "fullName": "BECKHAM LEE",
+          "lastName": "LEE",
+          "firstName": "BECKHAM"
+        },
+        "participantId": 756229
+      },
+      {
+        "id": 3873083,
+        "number": 74,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 756461,
+          "fullName": "CALVIN BROUILLETTE",
+          "lastName": "BROUILLETTE",
+          "firstName": "CALVIN"
+        },
+        "participantId": 756461
+      },
+      {
+        "id": 3873086,
+        "number": 77,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1012702,
+          "fullName": "ELIOT TURGEON",
+          "lastName": "TURGEON",
+          "firstName": "ELIOT"
+        },
+        "participantId": 1012702
+      },
+      {
+        "id": 3873075,
+        "number": 78,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "F"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 755145,
+          "fullName": "JACKSON CROSS",
+          "lastName": "CROSS",
+          "firstName": "JACKSON"
+        },
+        "participantId": 755145
+      },
+      {
+        "id": 3873082,
+        "number": 29,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "G"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 755149,
+          "fullName": "JACKSON TURCOTTE",
+          "lastName": "TURCOTTE",
+          "firstName": "JACKSON"
+        },
+        "participantId": 755149
+      },
+      {
+        "id": 3652554,
+        "number": 30,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": true,
+        "positions": [
+          "G"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 755126,
+          "fullName": "ALICIA LEPAGE",
+          "lastName": "LEPAGE",
+          "firstName": "ALICIA"
+        },
+        "participantId": 755126
+      },
+      {
+        "id": 3873040,
+        "number": null,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "Assistant Coach"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 1042439,
+          "fullName": "BRANDON MCCARTHY",
+          "lastName": "MCCARTHY",
+          "firstName": "BRANDON"
+        },
+        "participantId": 1042439
+      },
+      {
+        "id": 3873037,
+        "number": null,
+        "isCaptain": false,
+        "isOverage": false,
+        "isStarter": false,
+        "positions": [
+          "Assistant Coach"
+        ],
+        "isReleased": false,
+        "isUnderage": false,
+        "suspension": null,
+        "isAffiliate": false,
+        "isAlternate": false,
+        "participant": {
+          "id": 765743,
+          "fullName": "SIMON-ALEXANDRE LAGUË",
+          "lastName": "LAGUË",
+          "firstName": "SIMON-ALEXANDRE"
+        },
+        "participantId": 765743
+      }
+    ]
+  },
+  "gameStats": [
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 755149,
+      "type": "Goalie",
+      "schemaId": "0fc03085-67f4-4fe9-8816-f09181724aab",
+      "id": 20142308,
+      "result": null,
+      "shutout": false,
+      "starter": false,
+      "goalAgainst": 2,
+      "minutesPlayed": 13.816666666666666,
+      "participant": {
+        "HCRId": "2023188800089313",
+        "firstName": "JACKSON",
+        "lastName": "TURCOTTE",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ee472e3-38e5-6196-b273-0294283b7376",
+        "payReferenceId": null,
+        "id": 755149,
+        "fullName": "JACKSON TURCOTTE"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 755126,
+      "type": "Goalie",
+      "schemaId": "0fc03085-67f4-4fe9-8816-f09181724aab",
+      "id": 20142309,
+      "result": "loss",
+      "shutout": false,
+      "starter": true,
+      "goalAgainst": 4,
+      "minutesPlayed": 14.083333333333332,
+      "participant": {
+        "HCRId": "1500001190161",
+        "firstName": "ALICIA",
+        "lastName": "LEPAGE",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebb64ef-e5fd-639a-a6bc-06803bcf766a",
+        "payReferenceId": null,
+        "id": 755126,
+        "fullName": "ALICIA LEPAGE"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 776536,
+      "type": "Goalie",
+      "schemaId": "0fc03085-67f4-4fe9-8816-f09181724aab",
+      "id": 20142310,
+      "result": "win",
+      "shutout": true,
+      "starter": true,
+      "goalAgainst": 0,
+      "minutesPlayed": 27.9,
+      "participant": {
+        "HCRId": "2021190100040916",
+        "firstName": "GAVIN",
+        "lastName": "PERLIS",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec12767-22d8-612c-ad08-022b73ec2d7a",
+        "payReferenceId": null,
+        "id": 776536,
+        "fullName": "GAVIN PERLIS"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756105,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142311,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021188800033063",
+        "firstName": "HELIOS",
+        "lastName": "JOYAL JEANTY",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec0a9f6-015a-6ebc-a36a-06e982c5b5d4",
+        "payReferenceId": null,
+        "id": 756105,
+        "fullName": "HELIOS JOYAL JEANTY"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 755143,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142312,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "1500001192153",
+        "firstName": "WILLIAM",
+        "lastName": "LAGUE",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebb64f0-1579-6fce-8d76-068fc9a36a40",
+        "payReferenceId": null,
+        "id": 755143,
+        "fullName": "WILLIAM LAGUE"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756227,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142313,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021188800033534",
+        "firstName": "ÉDOUARD",
+        "lastName": "LEBUIS",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec0ad0d-4e76-6d26-b56b-022b73ec2d7a",
+        "payReferenceId": null,
+        "id": 756227,
+        "fullName": "ÉDOUARD LEBUIS"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756171,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142314,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2022188800043081",
+        "firstName": "EMILE",
+        "lastName": "CHÉNARD",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ed24a0f-fab1-693c-a147-0200d75649b0",
+        "payReferenceId": null,
+        "id": 756171,
+        "fullName": "EMILE CHÉNARD"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756345,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142315,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021188800039423",
+        "firstName": "HOLDEN",
+        "lastName": "VALADE",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec110ea-204e-6778-9a89-065371c4d13c",
+        "payReferenceId": null,
+        "id": 756345,
+        "fullName": "HOLDEN VALADE"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756461,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142316,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2022190700055658",
+        "firstName": "CALVIN",
+        "lastName": "BROUILLETTE",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ed3112c-803d-67fc-8ad1-0203e3f8a0f8",
+        "payReferenceId": null,
+        "id": 756461,
+        "fullName": "CALVIN BROUILLETTE"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756342,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142317,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021188800002474",
+        "firstName": "THOMAS",
+        "lastName": "MCCARTHY",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebd3dc0-ff84-6cf4-858a-02b4ba68f2d8",
+        "payReferenceId": null,
+        "id": 756342,
+        "fullName": "THOMAS MCCARTHY"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 1516068,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142318,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021188800031499",
+        "firstName": "MICHAËL",
+        "lastName": "VERREAULT",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec09a6b-5785-6a70-9ee2-02a13eb7aae4",
+        "payReferenceId": null,
+        "id": 1516068,
+        "fullName": "MICHAËL VERREAULT"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 755145,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142319,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2023188800069014",
+        "firstName": "JACKSON",
+        "lastName": "CROSS",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ee45bb2-fa7c-6d42-a0b7-0294283b7376",
+        "payReferenceId": null,
+        "id": 755145,
+        "fullName": "JACKSON CROSS"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 765317,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142320,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021190100035513",
+        "firstName": "EVAN JOSEPH",
+        "lastName": "TAZA",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec0cd39-231f-612c-aece-06e982c5b5d4",
+        "payReferenceId": null,
+        "id": 765317,
+        "fullName": "EVAN JOSEPH TAZA"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756230,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142321,
+      "pim": 2,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 1,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021188800015762",
+        "firstName": "MATHIS",
+        "lastName": "BELANGER",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebf6201-4e92-69a2-997a-02694ce0d08e",
+        "payReferenceId": null,
+        "id": 756230,
+        "fullName": "MATHIS BELANGER"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 756229,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142322,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "1500001190149",
+        "firstName": "BECKHAM",
+        "lastName": "LEE",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebb64f0-10bf-638a-9d79-020a2d3ab872",
+        "payReferenceId": null,
+        "id": 756229,
+        "fullName": "BECKHAM LEE"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 1012525,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142323,
+      "pim": 0,
+      "goals": 0,
+      "points": 2,
+      "assists": 2,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2023190100073507",
+        "firstName": "ALEX",
+        "lastName": "MACRAMALLA",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ee48edf-384b-6c86-9edd-0294283b7376",
+        "payReferenceId": null,
+        "id": 1012525,
+        "fullName": "ALEX MACRAMALLA"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182477,
+      "participantId": 1012702,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142324,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "1500001187972",
+        "firstName": "ELIOT",
+        "lastName": "TURGEON",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebb64ef-d966-64d8-b1c7-06803bcf766a",
+        "payReferenceId": null,
+        "id": 1012702,
+        "fullName": "ELIOT TURGEON"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 776535,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142325,
+      "pim": 0,
+      "goals": 0,
+      "points": 1,
+      "assists": 1,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021190100030238",
+        "firstName": "NICOLAS",
+        "lastName": "HAMILOS",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec07fcb-754b-6a74-b635-02a13eb7aae4",
+        "payReferenceId": null,
+        "id": 776535,
+        "fullName": "NICOLAS HAMILOS"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 776531,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142326,
+      "pim": 0,
+      "goals": 2,
+      "points": 2,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "1500001197880",
+        "firstName": "JONAH",
+        "lastName": "SMITH",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebb64f4-3c5e-6564-9b16-0695742fcc0e",
+        "payReferenceId": null,
+        "id": 776531,
+        "fullName": "JONAH SMITH"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 1012508,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142327,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2022190100102540",
+        "firstName": "MAX LOUIE",
+        "lastName": "YUSI",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ed69ea4-bff4-6964-96b0-02cbfed77a9a",
+        "payReferenceId": null,
+        "id": 1012508,
+        "fullName": "MAX LOUIE YUSI"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 1012504,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142328,
+      "pim": 0,
+      "goals": 0,
+      "points": 0,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2022190100044558",
+        "firstName": "JAMES",
+        "lastName": "MAKRISOPOULOS",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ed263c1-de11-6b26-9fc3-0203e3f8a0f8",
+        "payReferenceId": null,
+        "id": 1012504,
+        "fullName": "JAMES MAKRISOPOULOS"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 776519,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142329,
+      "pim": 0,
+      "goals": 1,
+      "points": 1,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": true,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "1500001169204",
+        "firstName": "ALEXANDER",
+        "lastName": "GABIZON",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ebb64f4-59a9-6024-be15-0695742fcc0e",
+        "payReferenceId": null,
+        "id": 776519,
+        "fullName": "ALEXANDER GABIZON"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 765305,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142330,
+      "pim": 0,
+      "goals": 1,
+      "points": 1,
+      "assists": 0,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2022190100049816",
+        "firstName": "ANGELO",
+        "lastName": "ZHANG",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ed2ae39-708c-6106-b28f-0613315fc88e",
+        "payReferenceId": null,
+        "id": 765305,
+        "fullName": "ANGELO ZHANG"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 776528,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142331,
+      "pim": 0,
+      "goals": 1,
+      "points": 2,
+      "assists": 1,
+      "powerplayGoals": 0,
+      "gameWinningGoal": false,
+      "powerplayPoints": 0,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2022190100019592",
+        "firstName": "AIDEN",
+        "lastName": "ZINGBOIM",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ed0467c-927b-6ae0-8dd9-0243d9933572",
+        "payReferenceId": null,
+        "id": 776528,
+        "fullName": "AIDEN ZINGBOIM"
+      }
+    },
+    {
+      "gameId": 953800,
+      "teamId": 182473,
+      "participantId": 776522,
+      "type": "Skater",
+      "schemaId": "6237d119-697b-4c5d-83c7-dff5bf5f96a5",
+      "id": 20142332,
+      "pim": 0,
+      "goals": 1,
+      "points": 1,
+      "assists": 0,
+      "powerplayGoals": 1,
+      "gameWinningGoal": false,
+      "powerplayPoints": 1,
+      "powerplayAssists": 0,
+      "shorthandedGoals": 0,
+      "shorthandedPoints": 0,
+      "penaltyOccurrences": 0,
+      "shorthandedAssists": 0,
+      "participant": {
+        "HCRId": "2021190100046845",
+        "firstName": "LAWSON",
+        "lastName": "HAMILTON",
+        "alternateName": null,
+        "pictureUrl": null,
+        "externalId": "1ec199a2-cd95-6288-82f6-06e982c5b5d4",
+        "payReferenceId": null,
+        "id": 776522,
+        "fullName": "LAWSON HAMILTON"
+      }
+    }
+  ]
+}

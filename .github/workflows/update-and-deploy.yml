@@ -1,0 +1,51 @@
+name: Update Stats & Deploy to Firebase Hosting
+
+on:
+  # Optional scheduled update (disabled by default: uncomment cron to run nightly at 06:00 UTC / 1:00 AM EST)
+  # schedule:
+  #   - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      fetch_new_games:
+        description: "Fetch latest games from Spordle before building"
+        required: true
+        default: "true"
+        type: boolean
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Fetch latest games from Spordle
+        if: ${{ inputs.fetch_new_games != false }}
+        run: python scripts/fetch_games.py --divisions "U11 B" "U13 B"
+
+      - name: Aggregate static stats JSON
+        run: python scripts/build_stats.py
+
+      - name: Install dependencies and build
+        run: |
+          npm ci
+          npm run build
+
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          channelId: live
+          projectId: ${{ vars.FIREBASE_PROJECT_ID }}

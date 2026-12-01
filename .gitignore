@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.firebase/
+.env
+.env.*
+__pycache__/
+*.pyc
+# Generated static datasets (rebuilt from schedule_*_json via scripts/build_stats.py)
+public/data/*.json
+# Legacy prototype script (superseded by scripts/fetch_games.py)
+gemini-code-1795397470745.py
