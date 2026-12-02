@@ -50,7 +50,7 @@ export function App() {
   // Load manifest on startup
   useEffect(() => {
     let cancelled = false;
-    fetch(`${import.meta.env.BASE_URL}data/manifest.json`)
+    fetch(`${import.meta.env.BASE_URL}data/manifest.json`, { cache: "no-cache" })
       .then((res) => {
         if (!res.ok) throw new Error(`Failed to load manifest (${res.status})`);
         return res.json() as Promise<Manifest>;
@@ -86,7 +86,8 @@ export function App() {
     let cancelled = false;
     setLoading(true);
     setError(null);
-    fetch(`${import.meta.env.BASE_URL}data/division_${activeDivisionId}.json`)
+    const cacheKey = manifest?.generatedAt ? `?v=${encodeURIComponent(manifest.generatedAt)}` : "";
+    fetch(`${import.meta.env.BASE_URL}data/division_${activeDivisionId}.json${cacheKey}`)
       .then((res) => {
         if (!res.ok) throw new Error(`Failed to load division ${activeDivisionId}`);
         return res.json() as Promise<DivisionDataset>;
