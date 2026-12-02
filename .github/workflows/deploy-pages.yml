@@ -53,7 +53,7 @@ jobs:
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.fetch_new_games == true) }}
         env:
           SPORDLE_API_KEY: ${{ secrets.SPORDLE_API_KEY }}
-        run: python scripts/fetch_games.py
+        run: python scripts/fetch_games.py --divisions "U11" "U13"
 
       - name: Aggregate static stats JSON
         run: python scripts/build_stats.py
