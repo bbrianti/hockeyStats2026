@@ -99,6 +99,33 @@ def format_clock(game_time: dict | None) -> str:
     return f"{int(mins)}:{int(secs):02d}"
 
 
+def game_time_sort_key(game_time: dict | None) -> tuple[int, int, int]:
+    """Sort key for linear chronological order (period asc, elapsed time asc)."""
+    if not game_time:
+        return (99, 2, 0)
+    p_raw = str(game_time.get("period") or "").strip().upper()
+    if p_raw.isdigit():
+        period_num = int(p_raw)
+    elif p_raw in ("OT", "P"):
+        period_num = 4
+    elif p_raw in ("SO", "TB"):
+        period_num = 5
+    else:
+        period_num = 99
+
+    el_m = game_time.get("elapsedMinutes")
+    el_s = game_time.get("elapsedSeconds")
+    if el_m is not None and el_s is not None:
+        return (period_num, 0, int(el_m) * 60 + int(el_s))
+
+    rem_m = game_time.get("minutes")
+    rem_s = game_time.get("seconds")
+    if rem_m is not None and rem_s is not None:
+        return (period_num, 1, -(int(rem_m) * 60 + int(rem_s)))
+
+    return (period_num, 2, 0)
+
+
 def build_team_stub(team: dict | None) -> dict:
     t = team or {}
     return {
@@ -391,7 +418,7 @@ def process_schedule_dir(schedule_dir: str) -> tuple[dict, dict]:
         # Box score goals & period breakdown
         goals_out = []
         period_scores = {"1": {"home": 0, "away": 0}, "2": {"home": 0, "away": 0}, "3": {"home": 0, "away": 0}}
-        for gl in box_score.get("goals") or []:
+        for gl in sorted(box_score.get("goals") or [], key=lambda x: game_time_sort_key(x.get("gameTime"))):
             gt = gl.get("gameTime") or {}
             period = str(gt.get("period") or "")
             tid = gl.get("teamId")
@@ -426,7 +453,7 @@ def process_schedule_dir(schedule_dir: str) -> tuple[dict, dict]:
             )
 
         penalties_out = []
-        for pen in box_score.get("penalties") or []:
+        for pen in sorted(box_score.get("penalties") or [], key=lambda x: game_time_sort_key(x.get("gameTime"))):
             gt = pen.get("gameTime") or {}
             p_info = pen.get("participant") or {}
             dur = (pen.get("duration") or {}).get("name") or ""
