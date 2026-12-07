@@ -1,15 +1,21 @@
 import { useEffect, useMemo, useState } from "react";
-import { Calendar, Flame, Star, Trophy, Users } from "lucide-react";
+import { Calendar, Download, Flame, Star, Swords, Trophy, Users } from "lucide-react";
 import { GameModal } from "./components/GameModal";
 import { GamesView } from "./components/GamesView";
+import { HeadToHeadView } from "./components/HeadToHeadView";
 import { LeadersView } from "./components/LeadersView";
 import { StandingsView } from "./components/StandingsView";
 import { TeamDetailView } from "./components/TeamDetailView";
 import type { DivisionDataset, GameRecord, LeagueFilter, Manifest } from "./types";
 
+interface BeforeInstallPromptEvent extends Event {
+  prompt: () => Promise<void>;
+  userChoice: Promise<{ outcome: "accepted" | "dismissed" }>;
+}
+
 const FAVORITES_STORAGE_KEY = "rinkpulse:favorite-teams:v1";
 
-type MainTab = "standings" | "leaders" | "games";
+type MainTab = "standings" | "leaders" | "games" | "compare";
 
 function loadFavorites(): Set<number> {
   try {
@@ -37,6 +43,28 @@ export function App() {
   const [selectedTeamId, setSelectedTeamId] = useState<number | null>(null);
   const [selectedGame, setSelectedGame] = useState<GameRecord | null>(null);
   const [favorites, setFavorites] = useState<Set<number>>(() => loadFavorites());
+  const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
+
+  useEffect(() => {
+    const onPrompt = (e: Event) => {
+      e.preventDefault();
+      setInstallPrompt(e as BeforeInstallPromptEvent);
+    };
+    const onInstalled = () => setInstallPrompt(null);
+    window.addEventListener("beforeinstallprompt", onPrompt);
+    window.addEventListener("appinstalled", onInstalled);
+    return () => {
+      window.removeEventListener("beforeinstallprompt", onPrompt);
+      window.removeEventListener("appinstalled", onInstalled);
+    };
+  }, []);
+
+  async function handleInstallApp() {
+    if (!installPrompt) return;
+    await installPrompt.prompt();
+    const { outcome } = await installPrompt.userChoice;
+    if (outcome === "accepted") setInstallPrompt(null);
+  }
 
   // Persist favorite teams in localStorage
   useEffect(() => {
@@ -200,28 +228,40 @@ export function App() {
               </div>
             </div>
 
-            {/* Division Switcher */}
-            {manifest && manifest.divisions.length > 0 && (
-              <div className="flex flex-wrap items-center gap-1.5 rounded-xl bg-slate-900 p-1 border border-slate-800">
-                {manifest.divisions.map((div) => {
-                  const isActive = div.id === activeDivisionId;
-                  return (
-                    <button
-                      key={div.id}
-                      type="button"
-                      onClick={() => handleSelectDivision(div.id)}
-                      className={`rounded-lg px-3 py-1.5 text-xs font-bold transition ${
-                        isActive
-                          ? "bg-sky-500 text-slate-950 shadow-sm"
-                          : "text-slate-300 hover:text-white hover:bg-slate-800"
-                      }`}
-                    >
-                      {div.categoryName}
-                    </button>
-                  );
-                })}
-              </div>
-            )}
+            {/* Division Switcher + Install App */}
+            <div className="flex flex-wrap items-center gap-2">
+              {installPrompt && (
+                <button
+                  type="button"
+                  onClick={handleInstallApp}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-sky-500/40 bg-sky-500/15 px-3 py-1.5 text-xs font-bold text-sky-300 hover:bg-sky-500/25 transition"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  Install App
+                </button>
+              )}
+              {manifest && manifest.divisions.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5 rounded-xl bg-slate-900 p-1 border border-slate-800">
+                  {manifest.divisions.map((div) => {
+                    const isActive = div.id === activeDivisionId;
+                    return (
+                      <button
+                        key={div.id}
+                        type="button"
+                        onClick={() => handleSelectDivision(div.id)}
+                        className={`rounded-lg px-3 py-1.5 text-xs font-bold transition ${
+                          isActive
+                            ? "bg-sky-500 text-slate-950 shadow-sm"
+                            : "text-slate-300 hover:text-white hover:bg-slate-800"
+                        }`}
+                      >
+                        {div.categoryName}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
           </div>
 
           {/* Navigation Tabs + Favorite Team Quick Chips */}
@@ -233,6 +273,7 @@ export function App() {
                     ["standings", "Standings", Trophy],
                     ["leaders", "Player Leaders", Users],
                     ["games", "Games & Scores", Calendar],
+                    ["compare", "Head-to-Head", Swords],
                   ] as const
                 ).map(([key, label, Icon]) => {
                   const isCurrent = selectedTeam === null && activeTab === key;
@@ -344,6 +385,20 @@ export function App() {
             games={activeData.games}
             teams={activeData.teams}
             teamsById={teamsById}
+            favorites={favorites}
+            activeLeague={activeLeague}
+            onChangeLeague={setActiveLeague}
+            onSelectGame={setSelectedGame}
+            onSelectTeam={handleSelectTeam}
+          />
+        )}
+
+        {activeData && !selectedTeam && activeTab === "compare" && (
+          <HeadToHeadView
+            teams={activeData.teams}
+            skaters={activeData.skaters}
+            goalies={activeData.goalies}
+            games={activeData.games}
             favorites={favorites}
             activeLeague={activeLeague}
             onChangeLeague={setActiveLeague}
